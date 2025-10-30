@@ -1,2 +1,2 @@
-vim.opt.termguicolors = true
-vim.cmd("colorscheme soft-rose")
+vim.cmd("colorscheme night-owl")
+

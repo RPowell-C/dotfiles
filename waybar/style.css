@@ -5,9 +5,9 @@
 }
 
 window#waybar {
-    background-color: rgba(250, 250, 250, 1.0);
-    border: 3px solid rgba(0, 0, 0, 1.0);
-    border-radius: 10px;
+    margin: .5em;
+    background-color: rgba(255, 255, 255, 0.0);
+    border: 4px solid rgba(0, 0, 0, 0.0);
     color: #3b3b3b;
     transition-property: background-color;
     transition-duration: .5s;
@@ -26,10 +26,10 @@ window#waybar.solo {
 }
 */
 #custom-word {
-    border-radius: 10px;
+    border-radius: 0px;
     margin-top: 5px;
     margin-bottom: 5px;
-    background-color: #3F3F3F;
+    background-color: #ffffff;
 }
 window#waybar.termite {
     background-color: #3F3F3F;
@@ -45,23 +45,31 @@ button {
     box-shadow: inset 0 -3px transparent;
     /* Avoid rounded borders under each button name */
     border: none;
-    border-radius: 0;
+    border-radius: 0px;
+}
+
+#workspaces {
+    background-color: rgba(255, 255, 255, 1.0);
+    border: 2px solid rgba(0, 0, 0, 1.0);
+    border-radius: 0px;
+    margin: 2px;
 }
 
 /* https://github.com/Alexays/Waybar/wiki/FAQ#the-workspace-buttons-have-a-strange-hover-effect */
 button:hover {
     background: inherit;
-    box-shadow: inset 0 -3px #ffffff;
 }
 
 #workspaces button {
     padding: 0 5px;
-    background-color: transparent;
-    color: #ffffff;
+    color: rgba(0, 0, 0, 1.0);
 }
 
+#workspaces button.active {
+    color: rgba(0, 0, 0, 1.0);
+}
 #workspaces button:hover {
-    background: rgba(0, 0, 0, 0.2);
+    background: rgba(0, 0, 0, 0.0);
 }
 
 #workspaces button.focused {
@@ -71,20 +79,28 @@ button:hover {
 
 #workspaces button.urgent {
     background-color: #eb4d4b;
+    border-radius: 0px;
 }
 
 #mode {
-    background-color: #64727D;
-    border-bottom: 3px solid #ffffff;
+    color: #e3092d;
+    border-bottom: 0px solid #ffffff;
 }
 #custom-updates {
     background-color: #e820a6;
-    border-radius: 10px;
+    border-radius: 0px;
     margin-top: 5px;
     margin-bottom: 5px;
 }
 
-
+.modules-right {
+    border: 2px solid rgba(0, 0, 0, 1.0);
+    border-radius: 0px;
+    background-color: rgba(255, 255, 255, 1.0);
+    color: rgba(0, 0, 0, 1.0);
+    margin-top: 5px;
+    margin-right: 2px;
+}
 
 #clock,
 #battery,
@@ -106,24 +122,29 @@ button:hover {
     color: #ffffff;
 }
 
-#window,
-#workspaces {
-    margin: 0 4px;
-}
+
 
 /* If workspaces is the leftmost module, omit left margin */
 .modules-left > widget:first-child > #workspaces {
     margin-left: 0;
+    border: 2px solid rgba(255, 255, 255, 1.0);
+    border-radius: 0px;
+    background-color: rgba(255, 255, 255, 0.0);
+    color: rgba(0, 0, 0, 1.0);
 }
 
 /* If workspaces is the rightmost module, omit right margin */
 .modules-right > widget:last-child > #workspaces {
     margin-right: 0;
+    border: 2px solid rgba(255, 255, 255, 1.0);
+    border-radius: 0px;
+    background-color: rgba(255, 255, 255, 0.0);
+    color: rgba(0, 0, 0, 1.0);
 }
 
 #custom-screenshot {
     background-color: #64727D;
-    border-radius: 10px;
+    border-radius: 0px;
     margin-top: 5px;
     margin-bottom: 5px;
     margin-left: 10px;
@@ -131,9 +152,11 @@ button:hover {
 }
 
 #clock {
-    color: #3b3b3b;
-    margin-top: 5px;
-    margin-bottom: 5px;
+    color: rgba(255, 255, 255, 1.0);
+    margin: 2px;
+    border: 2px solid rgba(255, 255, 255, 1.0);
+    border-radius: 3px;
+    background-color: rgba(0, 0, 0, 0.0);
 }
 
 
@@ -170,21 +193,21 @@ label:focus {
 }
 
 #cpu {
-    color: #3b3b3b;
     margin-top: 5px;
     margin-bottom: 5px;
+    color: rgba(0, 0, 0, 1.0)
 }
 
 #memory {
-    color: #3b3b3b;
     margin-top: 5px;
     margin-bottom: 5px;
+    color: rgba(0, 0, 0, 1.0)
 }
 
 #disk {
-    color: #3b3b3b;
     margin-top: 5px;
     margin-bottom: 5px;
+    color: rgba(0, 0, 0, 1.0)
 }
 
 #backlight {
@@ -192,9 +215,9 @@ label:focus {
 }
 
 #network {
-    color: #3b3b3b;
     margin-top: 5px;
     margin-bottom: 5px;
+    color: rgba(0, 0, 0, 1.0)
 }
 
 #network.disconnected {
@@ -202,9 +225,9 @@ label:focus {
 }
 
 #pulseaudio {
-    color: #3b3b3b;
     margin-top: 5px;
     margin-bottom: 5px;
+    color: rgba(0, 0, 0, 1.0)
 }
 
 #pulseaudio.muted {
@@ -215,6 +238,7 @@ label:focus {
 #wireplumber {
     background-color: #fff0f5;
     color: #000000;
+    color: rgba(0, 0, 0, 1.0)
 }
 
 #wireplumber.muted {
@@ -235,22 +259,6 @@ label:focus {
     background-color: #ffa000;
 }
 
-#temperature {
-    color: #3b3b3b;
-    margin-top: 5px;
-    margin-bottom: 5px;
-}
-
-#temperature.critical {
-    color: #9c504b;
-}
-
-#tray {
-    color: #3b3b3b;
-    margin-top: 5px;
-    margin-bottom: 5px;
-    margin-right: 5px;
-}
 
 #tray > .passive {
     -gtk-icon-effect: dim;
@@ -320,4 +328,3 @@ label:focus {
 #scratchpad.empty {
 	background-color: transparent;
 }
-

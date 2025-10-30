@@ -1,0 +1,74 @@
+{
+  "theme.font.name": "SauceCodePro Nerd Font",
+  "theme.font.label": "SauceCodePro Nerd Font Light",
+  "theme.bar.menus.enableShadow": false,
+  "theme.bar.scaling": 85,
+  "theme.bar.menus.opacity": 100,
+  "theme.bar.menus.card_radius": "0.4em",
+  "theme.bar.floating": true,
+  "theme.bar.transparent": true,
+  "theme.bar.background": "#11111b",
+  "theme.bar.menus.menu.dashboard.card.color": "#1e1e2e",
+  "theme.bar.buttons.enableBorders": false,
+  "theme.osd.enable": true,
+  "theme.bar.menus.dropdownmenu.background": "#1e1e2e",
+  "bar.launcher.autoDetectIcon": true,
+  "theme.bar.buttons.dashboard.enableBorder": false,
+  "bar.bluetooth.label": true,
+  "bar.layouts": {
+    "0": {
+      "left": [
+        "dashboard",
+        "media"
+      ],
+      "middle": [
+        "workspaces"
+      ],
+      "right": [
+        "network",
+        "clock",
+        "notifications"
+      ]
+    },
+    "1": {
+      "left": [
+        "workspaces"
+      ],
+      "middle": [
+        "media"
+      ],
+      "right": [
+        "clock",
+        "notifications"
+      ]
+    },
+    "2": {
+      "left": [
+        "dashboard",
+        "workspaces",
+        "windowtitle"
+      ],
+      "middle": [
+        "media"
+      ],
+      "right": [
+        "volume",
+        "clock",
+        "notifications"
+      ]
+    }
+  },
+  "scalingPriority": "hyprland",
+  "menus.dashboard.shortcuts.left.shortcut1.icon": "",
+  "menus.dashboard.shortcuts.left.shortcut1.command": "brave",
+  "menus.dashboard.shortcuts.left.shortcut1.tooltip": "Brave",
+  "theme.matugen": false,
+  "wallpaper.image": "/home/reidpowell/wallpapers/monitor1/archbw.png",
+  "theme.matugen_settings.mode": "dark",
+  "theme.matugen_settings.scheme_type": "content",
+  "theme.matugen_settings.variation": "standard_1",
+  "bar.customModules.storage.paths": [
+    "/"
+  ],
+  "wallpaper.pywal": false
+}

@@ -1,3 +1,5 @@
+-- Neotree my beloved
+
 require("neo-tree").setup({
 	close_if_last_window = false, -- Close Neo-tree if it is the last window left in the tab
 	popup_border_style = "rounded",
@@ -99,7 +101,7 @@ require("neo-tree").setup({
 	-- see `:h neo-tree-custom-commands-global`
 	commands = {},
 	window = {
-		position = "float",
+		position = "current",
 		width = 40,
 		mapping_options = {
 			noremap = true,
@@ -184,7 +186,7 @@ never_show_by_pattern = { -- uses glob style patterns
 	    },
     },
     follow_current_file = {
-	    enabled = false, -- This will find and focus the file in the active buffer every time
+	    enabled = true, -- This will find and focus the file in the active buffer every time
 	    --               -- the current file is changed while the tree is open.
 	    leave_dirs_open = false, -- `false` closes auto expanded dirs, such as with `:Neotree reveal`
     },

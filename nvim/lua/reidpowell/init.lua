@@ -1,15 +1,16 @@
+-- init file, basically the hub of all my other files
+
+require('reidpowell.colors')
 require('reidpowell.packer')
 require('reidpowell.tree')
 require('reidpowell.remap')
 require('reidpowell.set')
-require('reidpowell.telescope')
 require('reidpowell.discord')
-require('reidpowell.harpoon')
 require('reidpowell.lualine')
 require('reidpowell.cmp')
 require('reidpowell.sniprun')
-require('reidpowell.nterm')
 require('reidpowell.notfiy')
 require('reidpowell.mason')
 require('reidpowell.lsp')
-
+require('reidpowell.tiny-diag')
+require('reidpowell.atone')

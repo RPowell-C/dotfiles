@@ -1,3 +1,5 @@
+-- sniprun, allows me to run snippets of code directly from nvim
+
 require'sniprun'.setup({
   selected_interpreters = {},     --# use those instead of the default for the current filetype
   repl_enable = {},               --# enable REPL-like behavior for the given interpreters

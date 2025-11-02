@@ -1,3 +1,5 @@
+-- notification system that appears in the top right
+
 vim.notify = require("notify")
 
 local function notify_output(command, opts)

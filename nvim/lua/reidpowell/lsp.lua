@@ -1,25 +1,26 @@
-local lspconfig = require('lspconfig')
-lspconfig.pylsp.setup {
+-- configure my lsp here
+
+vim.lsp.config('pylsp', {
     settings = {
         pylsp = {
             plugins = {
                 pycodestyle = {
-                    ignore = {'W391'},
+                    ignore = {'W391', 'E501'},
                     maxLineLength = 100
                 }
             }
         }
-    }
-}
+    },
+})
 
 
-lspconfig.lua_ls.setup{}
-lspconfig.ts_ls.setup{}
-lspconfig.tailwindcss.setup{}
+vim.lsp.enable('lua_ls')
+vim.lsp.enable('ts_ls')
+vim.lsp.enable('tailwindcss')
 
 
 vim.diagnostic.config({
-    virtual_text = true,
+    virtual_text = false,
     signs = true,
     underline = true,
     update_in_insert = true,

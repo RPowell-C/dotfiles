@@ -1,3 +1,5 @@
+-- packer, I should probably change to a different package manager later
+
 -- This file can be loaded by calling `lua require('plugins')` from your init.vim
 
 -- Only required if you have packer configured as `opt`
@@ -67,6 +69,7 @@ use {"akinsho/toggleterm.nvim", tag = "*", config = function()
     require("toggleterm").setup()
 end}
 use 'gennaro-tedesco/nvim-peekup'
+use { "catppuccin/nvim", as = "catppuccin" }
 use {
     'doctorfree/cheatsheet.nvim',
     requires = {
@@ -75,4 +78,7 @@ use {
         {'nvim-lua/plenary.nvim'},
     }
 }
+use {'rachartier/tiny-inline-diagnostic.nvim'}
+use {'rebelot/kanagawa.nvim'}
+use {'XXiaoA/atone.nvim'}
 end)

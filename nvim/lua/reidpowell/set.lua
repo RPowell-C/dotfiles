@@ -1,3 +1,5 @@
+-- settings
+
 --line numbers
 vim.opt.nu = true
 vim.opt.relativenumber = true
@@ -27,6 +29,6 @@ vim.api.nvim_create_autocmd("ExitPre", {
 
 
 --colorscheme
-vim.cmd("colorscheme night-owl")
+vim.cmd("colorscheme kanagawa-wave")
 
 vim.notify = require("notify")
